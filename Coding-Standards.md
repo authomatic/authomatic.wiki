@@ -10,6 +10,16 @@
 * Code should pass pylint validation.
 * `# pylint: disable=xxx` is allowed where there is a clear reason for doing so. Please document as necessary.
 
-## Idiomatic Python
+# Idiomatic Python
 
 * Is to be preferred wherever possible. See: http://python.net/~goodger/projects/pycon/2007/idiomatic/handout.html
+
+# Python versions
+
+* Currently authomatic supports both python 2.x and 3.x - please be aware of this when coding and testing code.
+
+# Testing
+
+* unit and functional tests should be created wherever possible.
+* travis should be used to test both the validation steps above, and any unit tests.
+* local testing may be necessary for functional testing of some providers, since this may involve captchas etc which cannot be automated.
