@@ -1,3 +1,5 @@
+**Note** many of these guidelines are not yet in force, but are being worked towards, so should be considered for all future coding.
+
 # Validation
 
 ## PEP8
@@ -23,3 +25,7 @@
 * unit and functional tests should be created wherever possible.
 * travis should be used to test both the validation steps above, and any unit tests.
 * local testing may be necessary for functional testing of some providers, since this may involve captchas etc which cannot be automated.
+
+# Versioning
+
+* Semantic versioning should be used.
