@@ -1,3 +1,3 @@
 * Developing Authomatic
-  * Coding Standards
-  * Commit Policy
+  * [[Coding Standards|Coding Standards]]
+  * [[Commit Policy|Commit Policy]]
