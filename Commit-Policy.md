@@ -1,7 +1,8 @@
 # Rules
 
-* All commits must come through PRs - *never* commit to the master branch!
-* PRs developed within forks are preferred. Any PRs developed within the 'main' repo must be in branches with clear and appropriate naming (including issue numbers etc).
+* All commits must come through Pull Requests (PRs) - *never* commit to the master branch!
+* PRs developed within forks are preferred.
+* Any PRs developed within the 'main' repository must be in branches with clear and appropriate naming (including issue numbers etc). Like USERNAME-fixes-130.
 * PRs and commits must be as small and specific as possible.
 * PRs should always follow the [[Coding Standards|Coding Standards]]
 * PRs will only be considered once tests have passed (travis and/or local testing, as appropriate).

@@ -28,4 +28,4 @@
 
 # Versioning
 
-* Semantic versioning should be used.
+* Semantic versioning should be used, see https://semver.org for details.
