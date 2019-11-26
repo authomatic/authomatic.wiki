@@ -1,5 +1,6 @@
 # Rules
 
+* By committing you warrant that you are the sole copyright holder for the Work and that you have the right and power to commit it under the MIT license.
 * All commits must come through Pull Requests (PRs) - *never* commit to the master branch!
 * PRs developed within forks are preferred.
 * Any PRs developed within the 'main' repository must be in branches with clear and appropriate naming (including issue numbers etc). Like USERNAME-fixes-130.
