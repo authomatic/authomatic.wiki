@@ -18,12 +18,11 @@
 
 # Python versions
 
-* Currently authomatic supports both python 2.x and 3.x - please be aware of this when coding and testing code.
+* Currently authomatic supports python  3.10 and greater - please be aware of this when coding and testing code.
 
 # Testing
 
 * unit and functional tests should be created wherever possible.
-* travis should be used to test both the validation steps above, and any unit tests.
 * local testing may be necessary for functional testing of some providers, since this may involve captchas etc which cannot be automated.
 
 # Versioning
